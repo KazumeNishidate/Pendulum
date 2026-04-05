@@ -1,0 +1,2 @@
+$ gcc pend.c -o pend  -lgsl -lgslcblas -lm
+$ ./pend
